@@ -13,6 +13,8 @@ app.secret_key = os.getenv("SECRET_KEY", "bank_secret_key")
 # ---------------- DB Connection ----------------
 
 def get_db_connection():
+    
+
     return mysql.connector.connect(
         host=os.getenv("DB_HOST", "localhost"),
         user=os.getenv("DB_USER", "root"),
